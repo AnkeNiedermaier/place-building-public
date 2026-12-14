@@ -8,7 +8,6 @@ The PythonPart **PlaceBuilding** offers the possibility to create such building 
 
 Besides the building cubes, the related distance spaces can also be created and displayed with the PythonPart to check and adjust the arrangement. They are associative and therefor adapt automatically when the geometry changes. 
 
-An **Excel file** with a predefined schema is installed as essential component of the PythonPart. As it is identical with the **Assignmet** tab of the **AttributeWorkflow** PythonPart it can also be used to fill it in automatically from existing objects.
 
 ## Installation
 The PythonPart **PlaceBuilding** can be installed directly from the Plugin Manager in ALLPLAN.
